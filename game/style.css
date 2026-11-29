@@ -1,0 +1,43 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #14101f;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+.stage-wrap {
+  width: min(100vw, 177.78vh);
+  max-width: 1280px;
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #1c1533;
+  border-radius: 6px;
+  box-shadow: 0 0 60px rgba(255, 122, 26, 0.25), 0 8px 30px rgba(0, 0, 0, 0.6);
+  touch-action: none;
+  cursor: pointer;
+}
+#help {
+  margin: 10px 4px 0;
+  color: #cbbcf5;
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: center;
+}
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
